@@ -89,6 +89,6 @@ GitHub 저장소: DNA-Mutation-Analysis
 
 설명: README.md
 
-실행 순서: 저장소를 다운로드하고 압축을 푼다. Python 및 Biopython, Matplotlib 설치 상태를 확인한다. Jupyter에서 분석 노트북을 열고 입력 FASTA 경로를 확인한다. Kernel 메뉴에서 커널을 재시작하고 모든 셀을 순서대로 실행한다. 코돈과 아미노산 변화, 길이, 테스트 결과 및 출력 파일을 확인한다.
+실행 순서:  Python 3.13.0, Biopython 1.88, Matplotlib 3.11.2가 설치된 환경에서 Jupyter Notebook을 실행하고, 프로젝트 폴더 내 data 폴더에 sequence.fasta 파일이 있는지 확인한다. 이후 HBB_mutation_analysis.ipynb 파일을 열어 모든 코드 셀을 위에서부터 순서대로 실행한다. 코드는 FASTA 파일에서 HBB 기준 서열을 읽고 CDS 영역(51~494번)을 추출한 뒤, CDS의 20번째 염기 A를 T로 치환하여 변이 서열을 생성한다. 정상 서열과 변이 서열을 각각 아미노산 서열로 번역하고 비교하면 코돈은 GAG에서 GTG로, 아미노산은 글루탐산(E)에서 발린(V)으로 변화하며, 아미노산 길이는 모두 147개로 동일하게 나타난다. 분석이 완료되면 HBB_mutation_results.csv와 HBB_amino_acid_length.png 파일이 생성된다. 이후 Test_code.ipynb를 실행하여 정상 입력, 변이 적용, 경계값, 오류 입력, 통합 테스트가 모두 통과하는지 확인한다. 재현성을 확인하려면 새로운 작업 폴더에서 기존 CSV 및 그래프 파일을 삭제한 후 동일한 과정을 반복하여 분석 결과가 일치하고 결과 파일이 다시 생성되는지 확인한다.
 
 덮어쓰기 주의: 같은 폴더에서 재실행하면 기존 CSV 및 그래프가 덮어써질 수 있으므로 필요한 결과는 미리 보관한다.
